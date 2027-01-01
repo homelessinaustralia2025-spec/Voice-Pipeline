@@ -1,0 +1,6 @@
+{
+  "name": "Local Voice Pipeline",
+  "description": "An offline Python voice-to-voice pipeline builder and studio combining faster-whisper STT, a local mock LLM interface, and Kokoro-82M TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

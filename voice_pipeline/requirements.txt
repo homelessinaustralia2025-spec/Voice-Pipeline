@@ -1,0 +1,21 @@
+# Local Speech-to-Text (Part 1)
+faster-whisper>=1.1.0
+
+# Local Text-to-Speech (Part 2)
+kokoro>=0.9.4
+torch>=2.2.0
+soundfile>=0.12.1
+
+# Local Voice Activity Detection (Hands-free start/stop)
+silero-vad>=5.1.2
+onnxruntime>=1.19.0
+
+# Local Microphone Capture & Speaker Playback (Parts 1, 2, 3)
+sounddevice>=0.4.6
+numpy>=1.26.0
+
+# Local Headless Browser Tool (browser_tool.py)
+# After installing, run: playwright install chromium
+playwright>=1.49.0
+playwright-stealth>=1.0.6
+
